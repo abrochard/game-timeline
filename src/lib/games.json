@@ -12572,7 +12572,7 @@
     "igdbId": 1905,
     "slug": "fortnite",
     "igdbName": "Fortnite",
-    "cover": 603054,
+    "cover": 619500,
     "url": "https://www.igdb.com/games/fortnite",
     "rating": 82.6
   },
@@ -15167,6 +15167,24 @@
     "igdbName": "Fulcrum Defender",
     "cover": 452326,
     "url": "https://www.igdb.com/games/fulcrum-defender",
+    "rating": ""
+  },
+  {
+    "airtableId": "recbmhdY78ymu7xWv",
+    "title": "Wheelsprung",
+    "support": [
+      "Playdate"
+    ],
+    "genre": [
+      "2D platform"
+    ],
+    "date": "2026-11-24",
+    "completed": true,
+    "igdbId": 340856,
+    "slug": "wheelsprung",
+    "igdbName": "Wheelsprung",
+    "cover": 463135,
+    "url": "https://www.igdb.com/games/wheelsprung",
     "rating": ""
   }
 ]
