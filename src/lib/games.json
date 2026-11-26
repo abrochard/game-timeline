@@ -5791,7 +5791,7 @@
     "completed": true,
     "igdbId": 19601,
     "slug": "deus-ex-go",
-    "igdbName": "Deus Ex GO",
+    "igdbName": "Deus Ex Go",
     "cover": 98334,
     "url": "https://www.igdb.com/games/deus-ex-go",
     "rating": 83.0
@@ -13356,7 +13356,7 @@
     "completed": true,
     "igdbId": 329630,
     "slug": "vendran-las-aves",
-    "igdbName": "Vendr\u00e1n las aves",
+    "igdbName": "Vendr\u00e1n las Aves",
     "cover": 435346,
     "url": "https://www.igdb.com/games/vendran-las-aves",
     "rating": ""
@@ -15185,6 +15185,24 @@
     "igdbName": "Wheelsprung",
     "cover": 463135,
     "url": "https://www.igdb.com/games/wheelsprung",
+    "rating": ""
+  },
+  {
+    "airtableId": "recYLKwtHgid11mNh",
+    "title": "The Whiteout",
+    "support": [
+      "Playdate"
+    ],
+    "genre": [
+      "Point'n'click"
+    ],
+    "date": "2026-11-25",
+    "completed": true,
+    "igdbId": 288690,
+    "slug": "the-whiteout",
+    "igdbName": "The Whiteout",
+    "cover": 452311,
+    "url": "https://www.igdb.com/games/the-whiteout",
     "rating": ""
   }
 ]
