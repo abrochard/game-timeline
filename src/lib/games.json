@@ -5168,7 +5168,7 @@
     "igdbId": 1741,
     "slug": "mega-man-x",
     "igdbName": "Mega Man X",
-    "cover": 178634,
+    "cover": 615959,
     "url": "https://www.igdb.com/games/mega-man-x",
     "rating": 85.0
   },
@@ -6628,7 +6628,7 @@
     "igdbId": 55799,
     "slug": "push",
     "igdbName": "Push",
-    "cover": 44000,
+    "cover": 628660,
     "url": "https://www.igdb.com/games/push",
     "rating": ""
   },
@@ -9247,7 +9247,7 @@
     "igdbId": 159298,
     "slug": "yu-gi-oh-master-duel",
     "igdbName": "Yu-Gi-Oh! Master Duel",
-    "cover": 480511,
+    "cover": 627192,
     "url": "https://www.igdb.com/games/yu-gi-oh-master-duel",
     "rating": 80.0
   },
@@ -10069,7 +10069,7 @@
     "igdbId": 90435,
     "slug": "projekt",
     "igdbName": "Projekt",
-    "cover": 212164,
+    "cover": 629087,
     "url": "https://www.igdb.com/games/projekt",
     "rating": ""
   },
@@ -15203,6 +15203,25 @@
     "igdbName": "The Whiteout",
     "cover": 452311,
     "url": "https://www.igdb.com/games/the-whiteout",
+    "rating": ""
+  },
+  {
+    "airtableId": "recDvR1Dp6M2Nm8BB",
+    "title": "Zookeeper DX Touch Edition",
+    "support": [
+      "Android"
+    ],
+    "genre": [
+      "Arcade",
+      "Puzzle"
+    ],
+    "date": "2026-11-28",
+    "completed": "",
+    "igdbId": 104109,
+    "slug": "zookeeper-dx-touch-edition",
+    "igdbName": "Zookeeper DX Touch Edition",
+    "cover": 588586,
+    "url": "https://www.igdb.com/games/zookeeper-dx-touch-edition",
     "rating": ""
   }
 ]
