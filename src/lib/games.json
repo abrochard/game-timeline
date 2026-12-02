@@ -8568,7 +8568,7 @@
     "igdbId": 134483,
     "slug": "gunfire-reborn",
     "igdbName": "Gunfire Reborn",
-    "cover": 108889,
+    "cover": 636827,
     "url": "https://www.igdb.com/games/gunfire-reborn",
     "rating": ""
   },
@@ -15223,5 +15223,59 @@
     "cover": 588586,
     "url": "https://www.igdb.com/games/zookeeper-dx-touch-edition",
     "rating": ""
+  },
+  {
+    "airtableId": "recHP3RypG7RliZLV",
+    "title": "Long Puppy",
+    "support": [
+      "Playdate"
+    ],
+    "genre": [
+      "2D platform"
+    ],
+    "date": "2026-11-30",
+    "completed": true,
+    "igdbId": 340855,
+    "slug": "long-puppy",
+    "igdbName": "Long Puppy",
+    "cover": 465867,
+    "url": "https://www.igdb.com/games/long-puppy",
+    "rating": ""
+  },
+  {
+    "airtableId": "reciOcUB2Kew1v7eW",
+    "title": "Otto\u2019s Galactic Groove!!",
+    "support": [
+      "Playdate"
+    ],
+    "genre": [
+      "Rhythm"
+    ],
+    "date": "2026-12-01",
+    "completed": true,
+    "igdbId": 340851,
+    "slug": "ottos-galactic-groove",
+    "igdbName": "Otto\u2019s Galactic Groove!!",
+    "cover": 452318,
+    "url": "https://www.igdb.com/games/ottos-galactic-groove",
+    "rating": ""
+  },
+  {
+    "airtableId": "reczcfegBN1Xc4K2T",
+    "title": "Beat Saber",
+    "support": [
+      "Steam Frame"
+    ],
+    "genre": [
+      "Rhythm"
+    ],
+    "date": "2026-12-01",
+    "completed": "",
+    "igdbId": 83731,
+    "slug": "beat-saber",
+    "igdbName": "Beat Saber",
+    "cover": 615503,
+    "url": "https://www.igdb.com/games/beat-saber",
+    "rating": 85.0
   }
 ]
