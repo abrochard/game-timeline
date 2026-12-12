@@ -8568,7 +8568,7 @@
     "igdbId": 134483,
     "slug": "gunfire-reborn",
     "igdbName": "Gunfire Reborn",
-    "cover": 636827,
+    "cover": 649904,
     "url": "https://www.igdb.com/games/gunfire-reborn",
     "rating": ""
   },
@@ -8752,7 +8752,7 @@
     "igdbId": 9013,
     "slug": "thirty-flights-of-loving",
     "igdbName": "Thirty Flights of Loving",
-    "cover": 111948,
+    "cover": 646927,
     "url": "https://www.igdb.com/games/thirty-flights-of-loving",
     "rating": 90.0
   },
@@ -12572,7 +12572,7 @@
     "igdbId": 1905,
     "slug": "fortnite",
     "igdbName": "Fortnite",
-    "cover": 619500,
+    "cover": 647170,
     "url": "https://www.igdb.com/games/fortnite",
     "rating": 82.6
   },
@@ -12962,7 +12962,7 @@
     "igdbId": 166722,
     "slug": "the-case-of-the-golden-idol",
     "igdbName": "The Case of the Golden Idol",
-    "cover": 458368,
+    "cover": 646002,
     "url": "https://www.igdb.com/games/the-case-of-the-golden-idol",
     "rating": 89.0
   },
@@ -13187,7 +13187,7 @@
     "igdbId": 294041,
     "slug": "marvel-rivals",
     "igdbName": "Marvel Rivals",
-    "cover": 623039,
+    "cover": 649746,
     "url": "https://www.igdb.com/games/marvel-rivals",
     "rating": 78.5
   },
@@ -15277,5 +15277,41 @@
     "cover": 615503,
     "url": "https://www.igdb.com/games/beat-saber",
     "rating": 85.0
+  },
+  {
+    "airtableId": "recIPEhcfUYFBLsPn",
+    "title": "CatchaDiablos",
+    "support": [
+      "Playdate"
+    ],
+    "genre": [
+      "Roguelike"
+    ],
+    "date": "2026-12-09",
+    "completed": true,
+    "igdbId": 340850,
+    "slug": "catchadiablos",
+    "igdbName": "CatchaDiablos",
+    "cover": 467234,
+    "url": "https://www.igdb.com/games/catchadiablos",
+    "rating": ""
+  },
+  {
+    "airtableId": "recZClHMT4A6Ttl86",
+    "title": "Shadowgate PD",
+    "support": [
+      "Playdate"
+    ],
+    "genre": [
+      "Point'n'click"
+    ],
+    "date": "2026-12-11",
+    "completed": true,
+    "igdbId": 272467,
+    "slug": "shadowgate-pd",
+    "igdbName": "Shadowgate PD",
+    "cover": 338543,
+    "url": "https://www.igdb.com/games/shadowgate-pd",
+    "rating": ""
   }
 ]
