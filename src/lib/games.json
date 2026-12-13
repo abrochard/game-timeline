@@ -15313,5 +15313,23 @@
     "cover": 338543,
     "url": "https://www.igdb.com/games/shadowgate-pd",
     "rating": ""
+  },
+  {
+    "airtableId": "rec2gJMH8zR4t7Az6",
+    "title": "Thank You Bus Driver",
+    "support": [
+      "PC"
+    ],
+    "genre": [
+      "Racing"
+    ],
+    "date": "2026-12-12",
+    "completed": true,
+    "igdbId": 416605,
+    "slug": "thank-you-bus-driver",
+    "igdbName": "Thank You Bus Driver",
+    "cover": 603163,
+    "url": "https://www.igdb.com/games/thank-you-bus-driver",
+    "rating": ""
   }
 ]
