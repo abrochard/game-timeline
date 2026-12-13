@@ -15331,5 +15331,23 @@
     "cover": 603163,
     "url": "https://www.igdb.com/games/thank-you-bus-driver",
     "rating": ""
+  },
+  {
+    "airtableId": "recRze4UUgfvhVlwz",
+    "title": "Chance's Lucky Escape",
+    "support": [
+      "Playdate"
+    ],
+    "genre": [
+      "Point'n'click"
+    ],
+    "date": "2026-12-13",
+    "completed": true,
+    "igdbId": 340854,
+    "slug": "chances-lucky-escape",
+    "igdbName": "Chance's Lucky Escape",
+    "cover": 452310,
+    "url": "https://www.igdb.com/games/chances-lucky-escape",
+    "rating": ""
   }
 ]
