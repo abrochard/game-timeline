@@ -15349,5 +15349,21 @@
     "cover": 452310,
     "url": "https://www.igdb.com/games/chances-lucky-escape",
     "rating": ""
+  },
+  {
+    "airtableId": "recBoZbZQzVBQC27g",
+    "title": "Gorn",
+    "support": [
+      "Steam Frame"
+    ],
+    "genre": "",
+    "date": "2026-12-15",
+    "completed": true,
+    "igdbId": 41047,
+    "slug": "gorn",
+    "igdbName": "Gorn",
+    "cover": 103297,
+    "url": "https://www.igdb.com/games/gorn",
+    "rating": 73.4
   }
 ]
