@@ -5047,7 +5047,7 @@
     "igdbId": 11198,
     "slug": "rocket-league",
     "igdbName": "Rocket League",
-    "cover": 604926,
+    "cover": 652700,
     "url": "https://www.igdb.com/games/rocket-league",
     "rating": 88.70588235294117
   },
@@ -15356,7 +15356,9 @@
     "support": [
       "Steam Frame"
     ],
-    "genre": "",
+    "genre": [
+      "Beat'em Up"
+    ],
     "date": "2026-12-15",
     "completed": true,
     "igdbId": 41047,
@@ -15365,5 +15367,78 @@
     "cover": 103297,
     "url": "https://www.igdb.com/games/gorn",
     "rating": 73.4
+  },
+  {
+    "airtableId": "recxYrtJM6vL9Jspp",
+    "title": "Tiny Turnip",
+    "support": [
+      "Playdate"
+    ],
+    "genre": [
+      "2D platform",
+      "Metroidvania"
+    ],
+    "date": "2026-12-22",
+    "completed": true,
+    "igdbId": 340853,
+    "slug": "tiny-turnip",
+    "igdbName": "Tiny Turnip",
+    "cover": 452350,
+    "url": "https://www.igdb.com/games/tiny-turnip",
+    "rating": ""
+  },
+  {
+    "airtableId": "recTxZEGV5CTDBbq5",
+    "title": "Black Hole Havoc",
+    "support": [
+      "Playdate"
+    ],
+    "genre": [
+      "Arcade"
+    ],
+    "date": "2026-12-22",
+    "completed": true,
+    "igdbId": 340852,
+    "slug": "black-hole-havoc",
+    "igdbName": "Black Hole Havoc",
+    "cover": 458455,
+    "url": "https://www.igdb.com/games/black-hole-havoc",
+    "rating": ""
+  },
+  {
+    "airtableId": "recHPdV42naJKZqJ4",
+    "title": "Taria & Como",
+    "support": [
+      "Playdate"
+    ],
+    "genre": [
+      "2D platform"
+    ],
+    "date": "2026-12-23",
+    "completed": true,
+    "igdbId": 340849,
+    "slug": "taria-and-como",
+    "igdbName": "Taria & Como",
+    "cover": 452351,
+    "url": "https://www.igdb.com/games/taria-and-como",
+    "rating": ""
+  },
+  {
+    "airtableId": "recM13tFpJ5sIJlqG",
+    "title": "Blippo+",
+    "support": [
+      "Playdate"
+    ],
+    "genre": [
+      "FMV"
+    ],
+    "date": "2026-12-25",
+    "completed": true,
+    "igdbId": 325283,
+    "slug": "blippo-plus",
+    "igdbName": "Blippo+",
+    "cover": 426547,
+    "url": "https://www.igdb.com/games/blippo-plus",
+    "rating": ""
   }
 ]
