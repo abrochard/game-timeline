@@ -15440,5 +15440,23 @@
     "cover": 426547,
     "url": "https://www.igdb.com/games/blippo-plus",
     "rating": ""
+  },
+  {
+    "airtableId": "receHqs0yqUFl1xaa",
+    "title": "Super Mario Land",
+    "support": [
+      "Game Boy"
+    ],
+    "genre": [
+      "2D platform"
+    ],
+    "date": "2026-12-25",
+    "completed": true,
+    "igdbId": 1069,
+    "slug": "super-mario-land",
+    "igdbName": "Super Mario Land",
+    "cover": 357736,
+    "url": "https://www.igdb.com/games/super-mario-land",
+    "rating": ""
   }
 ]
